@@ -8,7 +8,7 @@ Para adicionar um novo idioma, é necessário executar os seguintes passos, na *
 ## Adicionar _language code_ em arquivo de configuração
 No arquivo de configuração **_config.yml**, a chave **languages** é associada a uma lista com os idiomas atualmente suportados no site. Para adicionar um novo idioma, é necessário adicionar o [language code](http://en.wikipedia.org/wiki/Language_code) do mesmo a essa lista. 
 
-É necessário manter `pt` como primeiro elemento da lista, por ser o idioma _default_. Por exemplo, ao adicionar o idioma Espanhol, cujo language code é _es_, a nova lista poderia ser da seguinte forma:
+É necessário manter `pt` como primeiro elemento da lista, por ser o idioma _default_. Por exemplo, ao adicionar o idioma Espanhol, cujo language code é `es`, a nova lista poderia ser da seguinte forma:
 ```bash
 languages: ["pt", "en", "es"]
 ```
